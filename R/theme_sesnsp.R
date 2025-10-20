@@ -8,9 +8,9 @@ theme_sesnsp <- function(base_size = 24, base_family = "noto") {
   ggplot2::theme_minimal(base_family = base_family, base_size = base_size) +
     ggplot2::theme(
       panel.grid = ggplot2::element_blank(),
-      axis.text = ggplot2::element_blank(),
       axis.ticks = ggplot2::element_blank(),
-      axis.title = ggplot2::element_blank(),
+      axis.text = element_text(size = 30, face = "bold"),           # números en ejes
+      axis.title = element_text(size = 36),
       legend.position = "bottom",
       plot.title = ggplot2::element_text(size = 38, face = "bold", colour = "#002f2a"),
       plot.subtitle = ggplot2::element_text(size = 24, colour = "#a57f2c", face = "bold"),
